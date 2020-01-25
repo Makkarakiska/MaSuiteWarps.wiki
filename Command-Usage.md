@@ -4,7 +4,7 @@ This is a list of commands
 
 ***
 
-**`/warp <warp> [player]`**  
+##### `/warp <warp> [player]` 
 **Permission:** masuitewarps.warp  
 **Arguments:**
 * `warp` name of the warp
@@ -15,7 +15,7 @@ This is a list of commands
 
 ***
 
-**`/setwarp <warp> [<hidden|global>]`**  
+##### `/setwarp <warp> [<hidden|global>]`
 **Permission:** masuitewarps.warp.set  
 **Arguments:**
 * `warp` name of the warp
@@ -28,7 +28,7 @@ This is a list of commands
 
 ***
 
-**`/delwarp <warp>`**  
+##### `/delwarp <warp>`
 **Permission:** masuitewarps.warp.delete
 **Arguments:**
 * `warp` name of the warp
@@ -37,7 +37,7 @@ This is a list of commands
 
 ***
 
-**`/warps`**  
+##### `/warps`
 **Permission:** masuitewarps.warp.list  
 **Description:** Lists all warps from cache
 
