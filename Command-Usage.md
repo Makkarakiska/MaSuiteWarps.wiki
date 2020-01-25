@@ -5,7 +5,10 @@ This is a list of commands
 ***
 
 ##### `/warp <warp> [player]` 
-**Permission:** masuitewarps.warp  
+**Permissions:** 
+* `masuitewarps.warp` - permission to warp 
+* `masuitewarps.cooldown.override` - permission to override cooldown
+ 
 **Arguments:**
 * `warp` name of the warp
 * `player` optional parameter to warp other players. 
