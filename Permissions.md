@@ -1,0 +1,14 @@
+These permissions are used across MaSuiteWarps. For detailed usage please check [Command Usage](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage) section.
+
+### Permissions
+| Permission node  | Description |
+| ------------- | ------------- |
+| masuitewarps.warp  | [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
+| masuitewarps.warp.other | [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player)  |
+| masuitewarps.warp.delete |  [`/delwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
+| masuitewarps.warp.list |  [`/warps` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warps) |
+| masuitewarps.warp.set  |  [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#delwarp-warp) |
+| masuitewarps.warp.set.global| [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
+| masuitewarps.warp.set.server | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
+| masuitewarps.warp.set.hidden | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
+| masuitewarps.warp.set.hidden | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
