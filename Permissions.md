@@ -11,4 +11,3 @@ These permissions are used across MaSuiteWarps. For detailed usage please check 
 | masuitewarps.warp.set.global| [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
 | masuitewarps.warp.set.server | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
 | masuitewarps.warp.set.hidden | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
-| masuitewarps.warp.set.hidden | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
