@@ -5,7 +5,6 @@ These permissions are used across MaSuiteWarps. For detailed usage please check 
 | ------------- | ------------- |
 | masuitewarps.warp  | [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
 | masuitewarps.warp.to.WARP_NAME  | [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
-| masuitewarps.warp.to.*| [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
 | masuitewarps.warp.server | [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
 | masuitewarps.warp.global| [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
 | masuitewarps.warp.hidden| [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
