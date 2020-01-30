@@ -20,3 +20,7 @@ These permissions are used across MaSuiteWarps. For detailed usage please check 
 | masuitewarps.warp.set.global| [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
 | masuitewarps.warp.set.server | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
 | masuitewarps.warp.set.hidden | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
+| masuitewarps.warp.sign.create | Permission to create a warp sign |
+| masuitewarps.warp.sign.server | Permission to warp to a server warp by using a warp sign |
+| masuitewarps.warp.sign.global | Permission to warp to a global warp by using a warp sign |
+| masuitewarps.warp.sign.hidden | Permission to warp to a hidden warp by using a warp sign |
