@@ -20,7 +20,7 @@ These permissions are used across MaSuiteWarps. For detailed usage please check 
 | masuitewarps.warp.set.global| [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
 | masuitewarps.warp.set.server | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
 | masuitewarps.warp.set.hidden | [`/setwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
-| masuitewarps.warp.sign.create | [Warp sign] (https://github.com/masagameplay/MaSuiteWarps/wiki/Warp-Signs) |
-| masuitewarps.warp.sign.server | [Warp sign] (https://github.com/masagameplay/MaSuiteWarps/wiki/Warp-Signs) |
-| masuitewarps.warp.sign.global | [Warp sign] (https://github.com/masagameplay/MaSuiteWarps/wiki/Warp-Signs) |
-| masuitewarps.warp.sign.hidden | [Warp sign] (https://github.com/masagameplay/MaSuiteWarps/wiki/Warp-Signs) |
+| masuitewarps.warp.sign.create | [Warp sign](https://github.com/masagameplay/MaSuiteWarps/wiki/Warp-Signs) |
+| masuitewarps.warp.sign.server | [Warp sign](https://github.com/masagameplay/MaSuiteWarps/wiki/Warp-Signs) |
+| masuitewarps.warp.sign.global | [Warp sign](https://github.com/masagameplay/MaSuiteWarps/wiki/Warp-Signs) |
+| masuitewarps.warp.sign.hidden | [Warp sign](https://github.com/masagameplay/MaSuiteWarps/wiki/Warp-Signs) |
