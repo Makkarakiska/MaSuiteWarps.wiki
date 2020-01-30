@@ -6,8 +6,13 @@ This is a list of commands
 
 ##### `/warp <warp> [player]` 
 **Permissions:** 
-* `masuitewarps.warp` - permission to warp 
+* `masuitewarps.warp` - permission to use this command
 * `masuitewarps.cooldown.override` - permission to override cooldown
+* `masuitewarps.warp.server` - permission to warp to global warps
+* `masuitewarps.warp.global` - permission to warp to server warps
+* `masuitewarps.warp.hidden` - permission to warp to hidden warps
+* `masuitewarps.warp.to.WARP_NAME` - if per warp permissions are enabled, this will grant permission to teleport specified warp. (Replace WARP_NAME with the name of your warp)
+* `masuitewarps.warp.to.*` - overrides per warp permissions
  
 **Arguments:**
 * `warp` name of the warp
