@@ -11,8 +11,7 @@ This is a list of commands
 * `masuitewarps.warp.server` - permission to warp to global warps
 * `masuitewarps.warp.global` - permission to warp to server warps
 * `masuitewarps.warp.hidden` - permission to warp to hidden warps
-* `masuitewarps.warp.to.WARP_NAME` - if per warp permissions are enabled, this will grant permission to teleport specified warp. (Replace WARP_NAME with the name of your warp)
-* `masuitewarps.warp.to.*` - overrides per warp permissions
+* `masuitewarps.warp.to.WARP_NAME` - if per warp permissions are enabled, this will grant permission to teleport specified warp. (Replace `WARP_NAME` with the name of your warp). Use `*` to give allow overriding per warp permission.
  
 **Arguments:**
 * `warp` name of the warp
