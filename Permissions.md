@@ -9,6 +9,7 @@ These permissions are used across MaSuiteWarps. For detailed usage please check 
 | masuitewarps.warp.global| [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
 | masuitewarps.warp.hidden| [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
 | masuitewarps.cooldown.override | [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
+| masuitewarps.warmup.override | [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player) |
 | masuitewarps.warp.other | [`/warp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warp-warp-player)  |
 | masuitewarps.warp.delete |  [`/delwarp` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#setwarp-warp-hiddenglobal) |
 | masuitewarps.warp.list |  [`/warps` command](https://github.com/masagameplay/MaSuiteWarps/wiki/Command-Usage#warps) |
