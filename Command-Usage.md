@@ -8,6 +8,7 @@ This is a list of commands
 **Permissions:** 
 * `masuitewarps.warp` - permission to use this command
 * `masuitewarps.cooldown.override` - permission to override cooldown
+* `masuitewarps.warmup.override` - permission to override warmup
 * `masuitewarps.warp.server` - permission to warp to global warps
 * `masuitewarps.warp.global` - permission to warp to server warps
 * `masuitewarps.warp.hidden` - permission to warp to hidden warps
