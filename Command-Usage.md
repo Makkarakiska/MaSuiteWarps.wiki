@@ -23,14 +23,16 @@ This is a list of commands
 
 ***
 
-##### `/setwarp <warp> [<hidden|global>]`
+##### `/setwarp <warp> <hidden|public> <server|global>`
 **Permission:** masuitewarps.warp.set  
 **Arguments:**
 * `warp` name of the warp
-* `hidden/global` optional parameter to set warp hidden or server warp
+* `hidden/public` is warp hidden or public?
     * Hidden `masuitewarps.warp.set.hidden`
-    * Server `masuitewarps.warp.set.server`
-    * Global `masuitewarps.warp.set.global` 
+    * Public `masuitewarps.warp.set.public` 
+* `server/global` is warp server or global warp?
+    * Global `masuitewarps.warp.set.global`
+    * Server `masuitewarps.warp.set.server`  
    
 **Description:** Creates or updates specified warp point with given parameters. By default, warp is public and global.
 
