@@ -4,7 +4,7 @@ This is a list of commands
 
 ***
 
-##### `/warp <warp> [player]` 
+##### `/warp <warp> [player] [-s]` 
 **Permissions:** 
 * `masuitewarps.warp` - permission to use this command
 * `masuitewarps.cooldown.override` - permission to override cooldown
@@ -13,11 +13,13 @@ This is a list of commands
 * `masuitewarps.warp.global` - permission to warp to server warps
 * `masuitewarps.warp.hidden` - permission to warp to hidden warps
 * `masuitewarps.warp.to.WARP_NAME` - if per warp permissions are enabled, this will grant permission to teleport specified warp. (Replace `WARP_NAME` with the name of your warp). Use `*` to give allow overriding per warp permission.
+* `masuitewarps.warp.silent` - permission to warp players without the warping message
  
 **Arguments:**
 * `warp` name of the warp
 * `player` optional parameter to warp other players. 
     * **Requires** ``masuitewarps.warp.other`` permission
+* `-s` warp player silently
 
 **Description:** Warp to specified target. If player is given, it will warp the player to the warp.
 
