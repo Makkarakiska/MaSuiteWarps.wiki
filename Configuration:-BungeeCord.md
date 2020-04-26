@@ -76,8 +76,17 @@ warp-in-other-server: "&cWarp is in the other server!"
 
 ***
 
+### `no-permission`
+This message is used to inform player that they don't have permission to execute specified thing.
+###### Example
+```YAML
+no-permission: "&cNo permission"
+```
+
+***
+
 ### `warp-hover-text`
-This message is used to inform player that there is click-to-teleport possibility while hovering warp's name
+This message is used to inform player that there is click-to-teleport possibility while hovering warp's name.
 ###### Example
 ```YAML
 warp-in-other-server: "&cWarp is in the other server!"
@@ -92,4 +101,12 @@ This section is used to build warp listing
 * **`hidden`** - how the hidden warps' title is showed in the list
 * **`name`** -  how the warp's name is showed
 * **`split`** - what character is used to split the warps
-
+###### Example
+```YAML
+warp:
+  global: "&7Global warps: &9"
+  server: "&7Server warps: &9"
+  hidden: "&7Hidden warps: &9"
+  name: "&9%warp%"
+  split: "&7, "
+```
