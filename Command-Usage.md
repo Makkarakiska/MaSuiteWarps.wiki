@@ -50,7 +50,8 @@ This is a list of commands
 ***
 
 ##### `/warps`
-**Permission:** `masuitewarps.warp.list` 
+**Permission:** `masuitewarps.warp.list`
+
 **Description:** Lists all warps from cache
 
 ***
