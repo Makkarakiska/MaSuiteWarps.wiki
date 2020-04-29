@@ -26,7 +26,7 @@ This is a list of commands
 ***
 
 ##### `/setwarp <warp> <hidden|public> <server|global>`
-**Permission:** masuitewarps.warp.set  
+**Permission:** `masuitewarps.warp.set`  
 **Arguments:**
 * `warp` name of the warp
 * `hidden/public` is warp hidden or public?
@@ -41,7 +41,7 @@ This is a list of commands
 ***
 
 ##### `/delwarp <warp>`
-**Permission:** masuitewarps.warp.delete
+**Permission:** `masuitewarps.warp.delete`
 **Arguments:**
 * `warp` name of the warp
 
@@ -50,7 +50,7 @@ This is a list of commands
 ***
 
 ##### `/warps`
-**Permission:** masuitewarps.warp.list  
+**Permission:** `masuitewarps.warp.list` 
 **Description:** Lists all warps from cache
 
 ***
